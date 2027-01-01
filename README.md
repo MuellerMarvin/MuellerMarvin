@@ -2,7 +2,7 @@
 
 I'm Marvin, a product engineer based in Berlin, Germany.
 
-I work at [<img src="https://github.com/kombohq.png?size=40" width="16" height="16" alt=""> Kombo](https://www.kombo.dev), where I build integrations with HR and payroll systems.
+I work at [<img src="./assets/kombo.svg" width="16" height="16" alt=""> Kombo](https://www.kombo.dev), where I build integrations with HR and payroll systems.
 
 Full-stack, TypeScript-first, driven by building things that actually get used.
 
